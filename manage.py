@@ -1,4 +1,3 @@
-"""Role-scoped CRUD forms for the eleven CampusHub relations."""
 from dataclasses import dataclass
 from datetime import date, datetime, time
 from decimal import Decimal, InvalidOperation

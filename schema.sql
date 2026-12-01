@@ -93,7 +93,6 @@ CREATE TABLE ATTENDANCE (
     UNIQUE (StudentID, SectionID, AttendDate)
 );
 
--- TeacherID is obtained through SECTION, as in the Phase 3 decomposition.
 CREATE TABLE ANNOUNCEMENT (
     AnnounceID INTEGER PRIMARY KEY,
     SectionID INTEGER NOT NULL REFERENCES SECTION(SectionID) ON DELETE RESTRICT,

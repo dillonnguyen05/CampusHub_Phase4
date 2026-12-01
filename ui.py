@@ -1,4 +1,3 @@
-"""HTML helpers using the original Campus portal's layout and styles."""
 from datetime import date, datetime, time
 from html import escape
 import re

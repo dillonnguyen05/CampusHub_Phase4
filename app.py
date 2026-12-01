@@ -1,4 +1,3 @@
-"""Run the local CampusHub Phase 4 portal with Python and SQLite."""
 import argparse
 from contextlib import closing
 from dataclasses import dataclass
